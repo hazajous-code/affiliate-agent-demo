@@ -42,7 +42,7 @@ figcaption b{color:var(--ink)}
 .lead-fig{margin-bottom:22px}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
 @media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}}
-.tag{display:inline-block;font-size:12px;font-weight:700;color:#fff;background:var(--acc);border-radius:4px;padding:1px 8px;vertical-align:2px}
+.tag{display:inline-block;font-size:12px;font-weight:700;color:var(--mute);background:#ecece8;border-radius:4px;padding:1px 8px;vertical-align:2px}
 .note{font-size:13px;color:var(--mute);margin-top:26px;border-top:1px solid var(--line);padding-top:14px}
 .btn{display:inline-flex;align-items:center;gap:6px;background:var(--ink);color:#fff;border-radius:10px;padding:10px 16px;font-weight:700;font-size:15px;text-decoration:none;min-height:44px;margin-top:14px}
 dialog{border:0;padding:0;max-width:min(96vw,1600px);background:transparent}
@@ -78,10 +78,10 @@ dialog button{position:fixed;top:14px;right:16px;font:inherit;font-size:15px;fon
       </ul>
     </div>
     <figure class="lead-fig"><button class="shot" type="button"><img src="img/d1_overview.jpg" alt="퍼포먼스 대시보드 전체 화면: KPI, 일별 매출과 전년비 그래프" loading="lazy"></button>
-      <figcaption><b>전체 보기</b> · 11월 누적 KPI와 일별 매출·전년비 <span class="tag">샘플 데이터</span></figcaption></figure>
+      <figcaption><b>전체 보기</b> · 11월 누적 KPI와 일별 매출·전년비 <span class="tag">수치 흐림 처리</span></figcaption></figure>
     <div class="grid">
       <figure><button class="shot" type="button"><img src="img/d3_publisher.jpg" alt="퍼블리셔 하나를 고른 화면" loading="lazy"></button>
-        <figcaption><b>퍼블리셔 보기</b> · 선택한 퍼블리셔의 일별 추이와 전년비</figcaption></figure>
+        <figcaption><b>퍼블리셔 보기</b> · Rakuten Rewards를 고른 화면, 일별 추이와 전년비</figcaption></figure>
       <figure><button class="shot" type="button"><img src="img/d2_spend.jpg" alt="ROAS 그래프, 지출 구성 표, 퍼블리셔 순위, 확인 필요일" loading="lazy"></button>
         <figcaption><b>ROAS · 지출 구성 · 확인 필요일</b> · 전년비 −40% 이하 또는 ROAS 4.5 미만인 날 자동 표시</figcaption></figure>
     </div>
@@ -127,16 +127,16 @@ dialog button{position:fixed;top:14px;right:16px;font:inherit;font-size:15px;fon
       </ul>
     </div>
     <figure class="lead-fig"><button class="shot" type="button"><img src="img/a1_anomaly.jpg" alt="특정일 매출 급감 원인을 설명하는 챗봇 답변과 그래프" loading="lazy"></button>
-      <figcaption><b>"11/11~12에 왜 매출이 빠졌어?"</b> · 규모·퍼블리셔·효율을 나눠 답하고 일별 그래프 첨부 <span class="tag">샘플 데이터</span></figcaption></figure>
+      <figcaption><b>"11/11~12에 왜 매출이 빠졌어?"</b> · 규모·퍼블리셔·효율을 나눠 답하고 일별 그래프 첨부 <span class="tag">수치 흐림 처리</span></figcaption></figure>
     <div class="grid">
       <figure><button class="shot" type="button"><img src="img/a2_publisher.jpg" alt="퍼블리셔 일별 그래프 답변과 근거 보기" loading="lazy"></button>
-        <figcaption><b>"캐시백 A 그래프로 보여줘"</b> · 전년비 막대와 근거 보기(조회 조건)</figcaption></figure>
+        <figcaption><b>"Rakuten 그래프로 보여줘"</b> · 일별 매출·전년비 차트와 근거 보기(조회 조건)</figcaption></figure>
       <figure><button class="shot" type="button"><img src="img/a3_network.jpg" alt="네트워크 전환 질문에 대한 답변" loading="lazy"></button>
         <figcaption><b>"다른 네트워크로 바꾸면?"</b> · 유지되는 것 / 새로 정의할 것 / 연결할 것</figcaption></figure>
     </div>
   </section>
 
-  <p class="note">대시보드와 챗봇 화면은 무작위로 만든 샘플 데이터로 캡처했습니다. 실제 실적이 아니며 퍼블리셔 이름도 가상입니다. 실제 버전은 로그인한 사람만 볼 수 있는 환경에서 운영합니다. 모니터링 화면은 공개 지면 수집 결과입니다.</p>
+  <p class="note">대시보드와 챗봇 화면은 실제 운영 화면을 캡처하되 금액·비율 등 수치는 흐리게 처리했습니다. 실제 버전은 로그인한 사람만 볼 수 있는 환경에서 운영합니다. 모니터링 화면은 공개 지면 수집 결과입니다.</p>
 </main>
 <dialog id="zoom"><button type="button" id="close">닫기</button><img alt=""></dialog>
 <script>
